@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aniket Gupta — Video Editor Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Aniket Gupta — video editor specializing in DaVinci Resolve, After Effects, and Canva."
+  />
+  <meta name="theme-color" content="#0B0B0E" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aniket Gupta — Video Editor Portfolio" />
+  <meta
+    property="og:description"
+    content="Sharp cuts. Clean motion. Built to hold attention. Explore long-form edits, reels, and client work by Aniket Gupta."
+  />
+  <meta property="og:image" content="assets/og-cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aniket Gupta — Video Editor Portfolio" />
+  <meta
+    name="twitter:description"
+    content="Sharp cuts. Clean motion. Built to hold attention. Explore long-form edits, reels, and client work by Aniket Gupta."
+  />
+  <meta name="twitter:image" content="assets/og-cover.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle editorial background grid -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Aniket Gupta Home">
+        <span class="brand-dot"></span>
+        <span class="brand-name" id="brandName">ANIKET<span class="accent">.</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#clients">Clients</a>
+        <a href="#work">Work</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#about">About</a>
+      <a href="#clients">Clients</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section: Animated PORTFOLIO backdrop with layered subject cutout -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-meta reveal-hero" style="--delay: 0ms">
+          <span class="pill pill-accent">
+            <span class="status-dot"></span>
+            <span id="heroAvailability">Available for freelance projects</span>
+          </span>
+          <span class="pill mono" id="heroRole">VIDEO EDITOR</span>
+        </div>
+
+        <!-- Layered Poster Stage -->
+        <div class="hero-stage" id="heroStage">
+          <div class="hero-aura" aria-hidden="true"></div>
+
+          <div class="hero-wordmark" aria-hidden="true">
+            <h1 class="hero-title" aria-label="Portfolio">
+              <span class="title-solid" data-text="PORTFOLIO">PORTFOLIO</span>
+            </h1>
+            <div class="hero-title-echo mono" id="heroEcho" aria-hidden="true">
+              <span>DA VINCI</span>
+              <span class="echo-dot"></span>
+              <span>AFTER EFFECTS</span>
+              <span class="echo-dot"></span>
+              <span>CANVA</span>
+            </div>
+          </div>
+
+          <div class="hero-cutout-wrap" id="heroPortrait">
+            <div class="cutout-placeholder">
+              <div class="portrait-initials">AG</div>
+            </div>
+          </div>
+
+          <span class="stage-mark tl" aria-hidden="true">+</span>
+          <span class="stage-mark tr" aria-hidden="true">+</span>
+          <span class="stage-mark bl" aria-hidden="true">+</span>
+          <span class="stage-mark br" aria-hidden="true">+</span>
+        </div>
+
+        <!-- Hero Info Bar directly below stage -->
+        <div class="hero-footer-bar reveal-hero" style="--delay: 260ms">
+          <div class="hero-copy">
+            <p class="hero-name" id="heroName">Aniket Gupta</p>
+            <p class="hero-tagline" id="heroTagline">
+              Sharp cuts. Clean motion. Built to hold attention.
+            </p>
+          </div>
+
+          <div class="hero-actions-col">
+            <div class="hero-actions">
+              <a href="#work" class="btn btn-primary">Explore Work</a>
+              <button type="button" class="btn btn-secondary" id="heroShowreelBtn" hidden>Watch Showreel</button>
+              <a href="#contact" class="btn btn-secondary">Let's Collaborate</a>
+            </div>
+            <div class="hero-social-strip" id="heroSocialStrip" aria-label="Quick social links"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Software Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-card" data-reveal>
+            <div class="section-label">
+              <span class="label-line"></span>
+              <span class="mono">ABOUT</span>
+            </div>
+            <h2 class="section-title">Editing built for pacing, emotion &amp; retention.</h2>
+            <p class="about-bio" id="aboutBio"></p>
+          </div>
+
+          <div class="software-panel" data-reveal style="--reveal-delay: 120ms">
+            <div class="section-label">
+              <span class="label-line"></span>
+              <span class="mono">SOFTWARE &amp; STACK</span>
+            </div>
+            <div class="software-list" id="softwareList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clients & Collaborators Row -->
+    <section class="section section-clients" id="clients">
+      <div class="container">
+        <div class="section-header-row" data-reveal>
+          <div>
+            <div class="section-label">
+              <span class="label-line"></span>
+              <span class="mono">CLIENTS &amp; COLLABORATORS</span>
+            </div>
+            <h2 class="section-title">Past &amp; Current Clients</h2>
+          </div>
+          <p class="section-hint">Click any card to visit their Instagram.</p>
+        </div>
+
+        <div class="clients-grid" id="clientsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Unified Video Showcase (Personal / Clients / Practice Switcher) -->
+    <section class="section video-section" id="work">
+      <div class="container">
+        <div class="work-top-bar" data-reveal>
+          <div>
+            <div class="section-label">
+              <span class="label-line"></span>
+              <span class="mono">SELECTED WORK</span>
+            </div>
+            <h2 class="section-title">Video Portfolio</h2>
+          </div>
+
+          <div class="category-switch" id="categorySwitch" role="tablist" aria-label="Choose video category">
+            <div class="switch-glider" id="switchGlider" aria-hidden="true"></div>
+            <button
+              type="button"
+              class="switch-btn active"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-personal"
+              data-category="personal"
+            >
+              <span>Personal</span>
+              <span class="switch-count mono" id="switchPersonalCount"></span>
+            </button>
+            <button
+              type="button"
+              class="switch-btn"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-clients"
+              data-category="clients"
+            >
+              <span>Clients</span>
+              <span class="switch-count mono" id="switchClientsCount"></span>
+            </button>
+            <button
+              type="button"
+              class="switch-btn"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-practice"
+              data-category="practice"
+            >
+              <span>Practice</span>
+              <span class="switch-count mono" id="switchPracticeCount"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Personal Panel -->
+        <div class="work-panel" id="panel-personal" role="tabpanel" data-panel="personal">
+          <div class="panel-header-row">
+            <div>
+              <h3 class="panel-title" id="personalTitle">Personal Work</h3>
+              <p class="section-subtitle" id="personalSubtitle"></p>
+            </div>
+            <div class="format-tabs" role="tablist" aria-label="Personal video format filter" data-scope="personal">
+              <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="longForm">16:9 Long-Form</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="shortForm">9:16 Reels</button>
+            </div>
+          </div>
+
+          <div class="subsection" data-format="longForm" data-scope="personal">
+            <div class="subsection-head">
+              <h3>Long-Form Videos <span class="badge mono">16:9</span></h3>
+              <span class="count mono" id="personalLongCount"></span>
+            </div>
+            <div class="grid-long" id="personalLongGrid"></div>
+
+            <div class="playlists-block" id="personalPlaylistsBlock" hidden>
+              <div class="subsection-head playlists-head">
+                <h3>YouTube Playlists <span class="badge mono">SERIES</span></h3>
+                <span class="count mono" id="personalPlaylistsCount"></span>
+              </div>
+              <div class="grid-playlists" id="personalPlaylistsGrid"></div>
+            </div>
+          </div>
+
+          <div class="subsection" data-format="shortForm" data-scope="personal">
+            <div class="subsection-head">
+              <h3>Reels &amp; Shorts <span class="badge mono">9:16</span></h3>
+              <span class="count mono" id="personalShortCount"></span>
+            </div>
+            <div class="grid-short" id="personalShortGrid"></div>
+          </div>
+        </div>
+
+        <!-- Clients Panel -->
+        <div class="work-panel" id="panel-clients" role="tabpanel" data-panel="clients" hidden>
+          <div class="panel-header-row">
+            <div>
+              <h3 class="panel-title" id="clientsWorkTitle">Client Work</h3>
+              <p class="section-subtitle" id="clientsWorkSubtitle"></p>
+            </div>
+            <div class="format-tabs" role="tablist" aria-label="Client video format filter" data-scope="clients">
+              <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="longForm">16:9 Long-Form</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="shortForm">9:16 Reels</button>
+            </div>
+          </div>
+
+          <!-- Optional client sub-divisions bar (auto-shown when videos set a group other than "general") -->
+          <div class="subdivision-bar" id="clientSubdivisionBar" hidden></div>
+
+          <div class="subsection" data-format="longForm" data-scope="clients">
+            <div class="subsection-head">
+              <h3>Long-Form Videos <span class="badge mono">16:9</span></h3>
+              <span class="count mono" id="clientsLongCount"></span>
+            </div>
+            <div class="grid-long" id="clientsLongGrid"></div>
+          </div>
+
+          <div class="subsection" data-format="shortForm" data-scope="clients">
+            <div class="subsection-head">
+              <h3>Reels &amp; Shorts <span class="badge mono">9:16</span></h3>
+              <span class="count mono" id="clientsShortCount"></span>
+            </div>
+            <div class="grid-short" id="clientsShortGrid"></div>
+          </div>
+        </div>
+
+        <!-- Practice Panel -->
+        <div class="work-panel" id="panel-practice" role="tabpanel" data-panel="practice" hidden>
+          <div class="panel-header-row">
+            <div>
+              <h3 class="panel-title" id="practiceTitle">Practice &amp; Experiments</h3>
+              <p class="section-subtitle" id="practiceSubtitle"></p>
+            </div>
+            <div class="format-tabs" role="tablist" aria-label="Practice video format filter" data-scope="practice">
+              <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="longForm">16:9 Long-Form</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="shortForm">9:16 Reels</button>
+            </div>
+          </div>
+
+          <div class="subsection" data-format="longForm" data-scope="practice">
+            <div class="subsection-head">
+              <h3>Long-Form Studies <span class="badge mono">16:9</span></h3>
+              <span class="count mono" id="practiceLongCount"></span>
+            </div>
+            <div class="grid-long" id="practiceLongGrid"></div>
+          </div>
+
+          <div class="subsection" data-format="shortForm" data-scope="practice">
+            <div class="subsection-head">
+              <h3>Reels &amp; Drills <span class="badge mono">9:16</span></h3>
+              <span class="count mono" id="practiceShortCount"></span>
+            </div>
+            <div class="grid-short" id="practiceShortGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Social Banners -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="contact-box" data-reveal>
+          <div class="contact-header">
+            <div class="section-label centered">
+              <span class="label-line"></span>
+              <span class="mono">GET IN TOUCH</span>
+              <span class="label-line"></span>
+            </div>
+            <h2 class="contact-title">Let's cut something unforgettable.</h2>
+            <p class="contact-subtitle">
+              Have raw footage, a channel to scale, or a creative idea? Reach out on any platform below.
+            </p>
+          </div>
+
+          <div class="social-banners" id="socialBanners"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footerYear">2026</span> Aniket Gupta. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Video Preview Modal -->
+  <div class="modal-backdrop" id="videoModal" hidden aria-modal="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="badge mono" id="modalTag">16:9</span>
+          <h3 id="modalTitle">Video Title</h3>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="Close preview">&times;</button>
+      </div>
+      <div class="modal-player" id="modalPlayer"></div>
+      <div class="modal-body">
+        <p id="modalDesc"></p>
+        <div class="modal-footer-row">
+          <div class="modal-meta mono">
+            <span id="modalDuration"></span>
+            <span id="modalTool"></span>
+            <span id="modalClient"></span>
+          </div>
+          <a id="modalExternalLink" class="btn btn-secondary modal-ext-btn" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            Open Video ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
